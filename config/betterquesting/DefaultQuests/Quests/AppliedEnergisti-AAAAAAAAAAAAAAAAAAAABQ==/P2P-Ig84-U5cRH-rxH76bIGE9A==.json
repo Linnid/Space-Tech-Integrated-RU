@@ -1,0 +1,121 @@
+{
+  "preRequisites:9": {
+    "0:10": {
+      "questIDHigh:4": 0,
+      "questIDLow:4": 128
+    }
+  },
+  "properties:10": {
+    "betterquesting:10": {
+      "autoClaim:1": 0,
+      "completion_animation:8": "default",
+      "completion_particle:8": "default",
+      "confetti_icon:10": {
+        "Count:3": 0,
+        "Damage:2": 0,
+        "OreDict:8": "",
+        "id:8": "minecraft:stick"
+      },
+      "countAsQuest:1": 1,
+      "desc:8": "§6P2P §rТуннель или «Туннели точка-точка» — это универсальная настраиваемая система для перемещения предметов/редстоуна/энергии/и жидкостей из одного места в другое через существующую МЭ-сеть без хранилища.\n\nТуннели представляют собой§e1 вход на N выходов §r. Это означает, что вы можете выводить данные в любое количество точек, но вводить их можно только в одну точку на туннель.\n\nСети могут поддерживать любое количество туннелей любых типов, и все они работают независимо друг от друга.\n\nТуннели МЭ могут использоваться для передачи каналов из одного места в другое и могут передавать до§e32 каналов §r, как и §6плотный кабель МЭ §r, при этом требуя только один канал на точку, что делает туннели очень мощным инструментом для расширения сетей МЭ, особенно на большие расстояния. Однако, несмотря на высокую гибкость, которую они обеспечивают, существует одно ограничение: канал p2p-туннеля не может передаваться через другой p2p-туннель, что означает невозможность их рекурсивного вложения.\n\nЧтобы настроить P2P-туннель, сначала необходимо настроить туннель для передачи желаемых данных, а затем настроить выходы в соответствии с их входом. Вы настраиваете соединения с помощью§6карты памяти §r. Сначала нажмите Shift+ПКМ на входе, чтобы сохранить его на карте памяти, затем просто нажмите ПКМ на разных выходах, чтобы сохранить вход на выходах. Это также задает тип выхода в соответствии с типом входа.\n\n§2Также можно создать усовершенствованную версию карты памяти, которая взаимодействует со всей сетью.",
+      "globalShare:1": 0,
+      "icon:10": {
+        "Count:3": 1,
+        "Damage:2": 460,
+        "OreDict:8": "",
+        "id:8": "appliedenergistics2:item.ItemMultiPart"
+      },
+      "isMain:1": 0,
+      "isSilent:1": 0,
+      "lockedProgress:1": 0,
+      "name:8": "P2P",
+      "notification_duration:5": -1.0,
+      "notification_effect:3": -1,
+      "notification_fade_in:5": -1.0,
+      "notification_fade_out:5": -1.0,
+      "notification_icon_offset_y:3": -2147483648,
+      "notification_icon_scale:5": -1.0,
+      "notification_pos_x:3": -2147483648,
+      "notification_pos_y:3": -2147483648,
+      "notification_show_icon:8": "default",
+      "notification_style:8": "default",
+      "notification_subtitle:8": "",
+      "notification_subtitle_scale:5": -1.0,
+      "notification_title:8": "",
+      "notification_title_scale:5": -1.0,
+      "particle_count:3": -1,
+      "questLogic:8": "AND",
+      "repeatTime:3": -1,
+      "repeat_relative:1": 1,
+      "simultaneous:1": 0,
+      "snd_complete:8": "random.levelup",
+      "snd_update:8": "random.levelup",
+      "taskLogic:8": "AND",
+      "visibility:8": "NORMAL"
+    }
+  },
+  "questIDHigh:4": 2454242965352891519,
+  "questIDLow:4": -6069586783761234700,
+  "rewards:9": {},
+  "tasks:9": {
+    "0:10": {
+      "autoConsume:1": 0,
+      "consume:1": 0,
+      "groupDetect:1": 0,
+      "ignoreNBT:1": 1,
+      "index:3": 0,
+      "partialMatch:1": 1,
+      "requireOnlyOneItem:1": 0,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 2,
+          "Damage:2": 460,
+          "OreDict:8": "",
+          "id:8": "appliedenergistics2:item.ItemMultiPart"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    },
+    "1:10": {
+      "autoConsume:1": 0,
+      "consume:1": 0,
+      "groupDetect:1": 0,
+      "ignoreNBT:1": 1,
+      "index:3": 1,
+      "partialMatch:1": 1,
+      "requireOnlyOneItem:1": 0,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "Damage:2": 0,
+          "OreDict:8": "",
+          "id:8": "appliedenergistics2:item.ToolMemoryCard",
+          "tag:10": {}
+        }
+      },
+      "taskID:8": "bq_standard:optional_retrieval"
+    },
+    "2:10": {
+      "autoConsume:1": 0,
+      "consume:1": 0,
+      "groupDetect:1": 0,
+      "ignoreNBT:1": 1,
+      "index:3": 2,
+      "partialMatch:1": 1,
+      "requireOnlyOneItem:1": 0,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "Damage:2": 0,
+          "OreDict:8": "",
+          "id:8": "betterp2p:advanced_memory_card",
+          "tag:10": {
+            "gui:1": 3,
+            "selectedIndex:10": {}
+          }
+        }
+      },
+      "taskID:8": "bq_standard:optional_retrieval"
+    }
+  }
+}

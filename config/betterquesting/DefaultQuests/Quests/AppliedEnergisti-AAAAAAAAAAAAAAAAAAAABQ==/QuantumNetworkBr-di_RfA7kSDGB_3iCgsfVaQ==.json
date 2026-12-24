@@ -1,0 +1,106 @@
+{
+  "preRequisites:9": {
+    "0:10": {
+      "questIDHigh:4": 0,
+      "questIDLow:4": 24
+    },
+    "1:10": {
+      "questIDHigh:4": 3934306737288201973,
+      "questIDLow:4": -4889338669924184104
+    },
+    "2:10": {
+      "questIDHigh:4": -8778974614048586328,
+      "questIDLow:4": -8435526313513365668
+    }
+  },
+  "properties:10": {
+    "betterquesting:10": {
+      "autoClaim:1": 0,
+      "completion_animation:8": "default",
+      "completion_particle:8": "default",
+      "confetti_icon:10": {
+        "Count:3": 0,
+        "Damage:2": 0,
+        "OreDict:8": "",
+        "id:8": "minecraft:stick"
+      },
+      "countAsQuest:1": 1,
+      "desc:8": "Квантовый сетевой мост§3 §r— это многоблочная структура, которая соединяет два потенциально отдалённых или даже находящихся в разных измерениях фрагмента сети. Создаётся путём создания 8 квантовых колец ME §3 §rи одной камеры квантовой связи ME §3 §r, при этом камера квантовой связи ME помещается в центр и окружаетcя 8 квантовыми кольцами ME.\n\n[img height=1000]betterquesting:textures/QB_Qring1.png[/img]\n\nКаждому мосту квантовой сети требуется питание для функционирования. Это питание должно поступать от фрагмента сети, к которому он подключен, до момента соединения моста; после чего питание будет доступно с любой стороны. Однако, если питание будет потеряно, соединение прекратится, и питание будет изыматься с той стороны, на которой находится мост, в попытке восстановить соединение.\n\nЧтобы установить связь между 2 квантовыми сетевыми мостами, вы должны создать пару§6Квантовых Запутанных Сингулярностей §r. Одна из них будет помещена в конкретное соединение. Каждый мост может соединяться только с одним другим мостом.\n\n[img height=1000]betterquesting:textures/QB_Qring2.png[/img]\n\nСингулярности AE2 создаются путем засыпания 256k любого блока внутрь§3Матери Конденсатора §r. Сингулярности могут стать квантово запутанными, если бросить сингулярность и порошок эндеров, а затем взорвать их вместе.",
+      "globalShare:1": 0,
+      "icon:10": {
+        "Count:3": 1,
+        "Damage:2": 0,
+        "OreDict:8": "",
+        "id:8": "appliedenergistics2:tile.BlockQuantumRing"
+      },
+      "isMain:1": 0,
+      "isSilent:1": 0,
+      "lockedProgress:1": 0,
+      "name:8": "Квантовый сетевой мост",
+      "notification_duration:5": -1.0,
+      "notification_effect:3": -1,
+      "notification_fade_in:5": -1.0,
+      "notification_fade_out:5": -1.0,
+      "notification_icon_offset_y:3": -2147483648,
+      "notification_icon_scale:5": -1.0,
+      "notification_pos_x:3": -2147483648,
+      "notification_pos_y:3": -2147483648,
+      "notification_show_icon:8": "default",
+      "notification_style:8": "default",
+      "notification_subtitle:8": "",
+      "notification_subtitle_scale:5": -1.0,
+      "notification_title:8": "",
+      "notification_title_scale:5": -1.0,
+      "particle_count:3": -1,
+      "questLogic:8": "AND",
+      "repeatTime:3": -1,
+      "repeat_relative:1": 1,
+      "simultaneous:1": 0,
+      "snd_complete:8": "random.levelup",
+      "snd_update:8": "random.levelup",
+      "taskLogic:8": "AND",
+      "visibility:8": "NORMAL"
+    }
+  },
+  "questIDHigh:4": 8516255751136888881,
+  "questIDLow:4": -9079405821820414615,
+  "rewards:9": {},
+  "tasks:9": {
+    "0:10": {
+      "autoConsume:1": 0,
+      "consume:1": 0,
+      "groupDetect:1": 0,
+      "ignoreNBT:1": 1,
+      "index:3": 0,
+      "partialMatch:1": 1,
+      "requireOnlyOneItem:1": 0,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "Damage:2": 0,
+          "OreDict:8": "",
+          "id:8": "appliedenergistics2:tile.BlockCondenser"
+        },
+        "1:10": {
+          "Count:3": 8,
+          "Damage:2": 0,
+          "OreDict:8": "",
+          "id:8": "appliedenergistics2:tile.BlockQuantumRing"
+        },
+        "2:10": {
+          "Count:3": 1,
+          "Damage:2": 0,
+          "OreDict:8": "",
+          "id:8": "appliedenergistics2:tile.BlockQuantumLinkChamber"
+        },
+        "3:10": {
+          "Count:3": 2,
+          "Damage:2": 48,
+          "OreDict:8": "",
+          "id:8": "appliedenergistics2:item.ItemMultiMaterial"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    }
+  }
+}

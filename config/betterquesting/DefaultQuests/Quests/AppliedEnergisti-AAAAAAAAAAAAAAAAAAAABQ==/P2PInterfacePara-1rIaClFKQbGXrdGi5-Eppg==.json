@@ -1,0 +1,70 @@
+{
+  "preRequisites:9": {
+    "0:10": {
+      "questIDHigh:4": 3010639817883009679,
+      "questIDLow:4": -6739056000943019550
+    },
+    "1:10": {
+      "questIDHigh:4": 6432556703531286608,
+      "questIDLow:4": -6219066342093590357
+    }
+  },
+  "properties:10": {
+    "betterquesting:10": {
+      "autoClaim:1": 0,
+      "completion_animation:8": "default",
+      "completion_particle:8": "default",
+      "confetti_icon:10": {
+        "Count:3": 0,
+        "Damage:2": 0,
+        "OreDict:8": "",
+        "id:8": "minecraft:stick"
+      },
+      "countAsQuest:1": 1,
+      "desc:8": "Параллелизация процессов может значительно сократить время ожидания, поэтому настоятельно рекомендуется использовать интерфейсы P2P.\n\n§2Это задание служит руководством по использованию интерфейсов P2P. §r\n\nКак и в любом P2P-соединении, должен быть один вход, который в данном случае содержит§6МЭ-схемы §r.\n\n[img height=1000]betterquesting:textures/QB_P2P_Interface1.png[/img]\n\nПосле вставки шаблонов в первый P2P-интерфейс разместите остальные нужные выходные интерфейсы и соедините их с помощью§6карты памяти §r.\n\nНа изображении ниже интерфейс P2P, выделенный зеленым цветом, хранит шаблоны, а выделенные синим цветом — это выходные интерфейсы, которые будут подключать машины к системе ME.\n\n[img height=1000]betterquesting:textures/QB_P2P_Interface2.png[/img]\n\nУбедитесь, что режим блокировки включен на всех выходных интерфейсах P2P, чтобы предотвратить блокировку и одновременное выполнение нескольких рецептов на одном и том же оборудовании.\n\n[warn]Режим блокировки не будет работать в прессах, поскольку они учитывают форму как изделие.[/warn]\n\n[img height=1000]betterquesting:textures/QB_P2P_Interface3.png[/img]\n\nНаконец, разместите нужные машины на выходных P2P-интерфейсах и добавьте способ извлечения предметов после завершения операции, в данном случае — импортные шины.\n\n[img height=1000]betterquesting:textures/QB_P2P_Interface4.png[/img]\n\nIt is recommended that conveyors are used to insert into interfaces to save up on channels.\n\n[img height=1000]betterquesting:textures/QB_P2P_Interface5.png[/img]\n\n",
+      "globalShare:1": 0,
+      "icon:10": {
+        "Count:3": 1,
+        "Damage:2": 0,
+        "OreDict:8": "",
+        "id:8": "neenergistics:tile.pattern_interface"
+      },
+      "isMain:1": 0,
+      "isSilent:1": 0,
+      "lockedProgress:1": 0,
+      "name:8": "Параллелизация интерфейса P2P",
+      "notification_duration:5": -1.0,
+      "notification_effect:3": -1,
+      "notification_fade_in:5": -1.0,
+      "notification_fade_out:5": -1.0,
+      "notification_icon_offset_y:3": -2147483648,
+      "notification_icon_scale:5": -1.0,
+      "notification_pos_x:3": -2147483648,
+      "notification_pos_y:3": -2147483648,
+      "notification_show_icon:8": "default",
+      "notification_style:8": "default",
+      "notification_subtitle:8": "",
+      "notification_subtitle_scale:5": -1.0,
+      "notification_title:8": "",
+      "notification_title_scale:5": -1.0,
+      "particle_count:3": -1,
+      "questLogic:8": "AND",
+      "repeatTime:3": -1,
+      "repeat_relative:1": 1,
+      "simultaneous:1": 0,
+      "snd_complete:8": "random.levelup",
+      "snd_update:8": "random.levelup",
+      "taskLogic:8": "AND",
+      "visibility:8": "NORMAL"
+    }
+  },
+  "questIDHigh:4": -2976287772122660431,
+  "questIDLow:4": -7517121705406289498,
+  "rewards:9": {},
+  "tasks:9": {
+    "0:10": {
+      "index:3": 0,
+      "taskID:8": "bq_standard:checkbox"
+    }
+  }
+}

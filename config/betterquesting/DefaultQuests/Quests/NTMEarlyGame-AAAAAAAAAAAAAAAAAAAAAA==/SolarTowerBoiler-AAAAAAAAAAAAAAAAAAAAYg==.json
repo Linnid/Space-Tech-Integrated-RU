@@ -1,0 +1,92 @@
+{
+  "preRequisites:9": {
+    "0:10": {
+      "questIDHigh:4": 0,
+      "questIDLow:4": 85
+    }
+  },
+  "properties:10": {
+    "betterquesting:10": {
+      "autoClaim:1": 0,
+      "completion_animation:8": "default",
+      "completion_particle:8": "default",
+      "confetti_icon:10": {
+        "Count:3": 0,
+        "Damage:2": 0,
+        "OreDict:8": "",
+        "id:8": "minecraft:stick"
+      },
+      "countAsQuest:1": 1,
+      "desc:8": "Солнечный башенный котёл§3 §r— это машина начального уровня, которая может использовать солнечный свет от гелиостатных зеркал для кипячения воды.\n\nСолнечная башенная котельная получает тепло от гелиостатических зеркал, направленных на неё. Наведение зеркала на котёл можно выполнить с помощью инструмента регулировки зеркала: щелчок правой кнопкой мыши по котлу сохраняет его положение в инструменте, а последующие клики по зеркалам направляют их на связанный котёл. Максимальная дальность действия зеркал составляет 25 блоков, эффективность зеркала при этом не снижается с расстоянием. Котёл расходует 1 мБ воды на каждые 12,5 зеркал за тик при полном солнечном освещении и производит 100 мБ пара на каждый мБ потреблённой воды. Однако скорость расхода воды округляется вниз до миллибакета. Таким образом, для получения первых 100 мБ/т пара требуется 13 зеркал, для следующих ста мБ — 12 зеркал, затем 13, 12 и так далее.\n\nПоскольку тепло, которое обеспечивает каждое зеркало, основано на солнечном свете, зеркала с массивными блоками над ними работать не будут, а количество тепла уменьшается с уменьшением света вечером, пока ночью оно не исчезнет.\n\nСолнечный башенный котел может производить только обычный пар, и поэтому тип жидкости нельзя изменить с помощью идентификаторов жидкостей.",
+      "globalShare:1": 0,
+      "icon:10": {
+        "Count:3": 1,
+        "Damage:2": 0,
+        "OreDict:8": "",
+        "id:8": "hbm:tile.machine_solar_boiler"
+      },
+      "isMain:1": 0,
+      "isSilent:1": 0,
+      "lockedProgress:1": 0,
+      "name:8": "Солнечная башенная котельная",
+      "notification_duration:5": -1.0,
+      "notification_effect:3": -1,
+      "notification_fade_in:5": -1.0,
+      "notification_fade_out:5": -1.0,
+      "notification_icon_offset_y:3": -2147483648,
+      "notification_icon_scale:5": -1.0,
+      "notification_pos_x:3": -2147483648,
+      "notification_pos_y:3": -2147483648,
+      "notification_show_icon:8": "default",
+      "notification_style:8": "default",
+      "notification_subtitle:8": "",
+      "notification_subtitle_scale:5": -1.0,
+      "notification_title:8": "",
+      "notification_title_scale:5": -1.0,
+      "particle_count:3": -1,
+      "questLogic:8": "AND",
+      "repeatTime:3": -1,
+      "repeat_relative:1": 1,
+      "simultaneous:1": 0,
+      "snd_complete:8": "random.levelup",
+      "snd_update:8": "random.levelup",
+      "taskLogic:8": "AND",
+      "visibility:8": "NORMAL"
+    }
+  },
+  "questIDHigh:4": 0,
+  "questIDLow:4": 98,
+  "rewards:9": {},
+  "tasks:9": {
+    "0:10": {
+      "autoConsume:1": 0,
+      "consume:1": 0,
+      "groupDetect:1": 0,
+      "ignoreNBT:1": 0,
+      "index:3": 0,
+      "partialMatch:1": 1,
+      "requireOnlyOneItem:1": 0,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "Damage:2": 0,
+          "OreDict:8": "",
+          "id:8": "hbm:tile.machine_solar_boiler"
+        },
+        "1:10": {
+          "Count:3": 13,
+          "Damage:2": 0,
+          "OreDict:8": "",
+          "id:8": "hbm:tile.solar_mirror"
+        },
+        "2:10": {
+          "Count:3": 1,
+          "Damage:2": 0,
+          "OreDict:8": "",
+          "id:8": "hbm:item.mirror_tool"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    }
+  }
+}

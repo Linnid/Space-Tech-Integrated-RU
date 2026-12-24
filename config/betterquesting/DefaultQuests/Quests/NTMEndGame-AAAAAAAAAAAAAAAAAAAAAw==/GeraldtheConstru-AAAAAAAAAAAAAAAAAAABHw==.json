@@ -1,0 +1,124 @@
+{
+  "preRequisites:9": {
+    "0:10": {
+      "questIDHigh:4": -5820571461686902250,
+      "questIDLow:4": -7463900132579087342
+    },
+    "1:10": {
+      "questIDHigh:4": 933031615375755484,
+      "questIDLow:4": -7464550460630170760
+    },
+    "2:10": {
+      "questIDHigh:4": -7013887161315277003,
+      "questIDLow:4": -6342970177126414439
+    },
+    "3:10": {
+      "questIDHigh:4": 0,
+      "questIDLow:4": 22
+    },
+    "4:10": {
+      "questIDHigh:4": -2877061312423048082,
+      "questIDLow:4": -5368352785356249209
+    },
+    "5:10": {
+      "questIDHigh:4": -1189253320062909781,
+      "questIDLow:4": -6800707918761409876
+    },
+    "6:10": {
+      "questIDHigh:4": -1700637159252996448,
+      "questIDLow:4": -5405662162268746253
+    }
+  },
+  "properties:10": {
+    "betterquesting:10": {
+      "autoClaim:1": 0,
+      "completion_animation:8": "default",
+      "completion_particle:8": "default",
+      "confetti_icon:10": {
+        "Count:3": 0,
+        "Damage:2": 0,
+        "OreDict:8": "",
+        "id:8": "minecraft:stick"
+      },
+      "countAsQuest:1": 1,
+      "desc:8": "§6Джеральд, строительный андроид §r, является самым мощным оружием в моде. Использование этого имеет побочный эффект — поджог мира, но также получение тектита, который содержит §6Осмиридий §r.\n\nДжеральд — это самый сложный рецепт мода, требующий сотни тысяч предметов, главным образом связанных с цепями.\n\nДля добычи огромного количества§6висмута §r, §6тантала §rи §6кремния §rтребуется, поэтому не сдерживайтесь в обработке рудного основания и параллельной работе множества процессов. Если вы еще не использовали §dAE2 §r, это настоятельно рекомендуется на этом этапе игры.\n\nЗапуск Джеральда приведет к глобальному пожару, который уничтожит всю жизнь, включая все деревья и траву. Обязательно сохраните резервную копию вашего мира перед его запуском. Джеральда также можно запустить в§eНижнем мире §rили §eКонце §r.\n\n§2Требуется плазменная кузница с входной энергией плазмы 25 MTU/т. §r §2Необходима плазма DHC или Stellar Flux. §r\n\nЧертежи§2можно найти в строениях, купить у Bobmazon или изготовить в Прецизионном Сборщике.",
+      "globalShare:1": 0,
+      "icon:10": {
+        "Count:3": 1,
+        "Damage:2": 0,
+        "OreDict:8": "",
+        "id:8": "hbm:item.sat_gerald",
+        "tag:10": {}
+      },
+      "isMain:1": 0,
+      "isSilent:1": 0,
+      "lockedProgress:1": 0,
+      "name:8": "Джеральд, строительный андроид",
+      "notification_duration:5": -1.0,
+      "notification_effect:3": -1,
+      "notification_fade_in:5": -1.0,
+      "notification_fade_out:5": -1.0,
+      "notification_icon_offset_y:3": -2147483648,
+      "notification_icon_scale:5": -1.0,
+      "notification_pos_x:3": -2147483648,
+      "notification_pos_y:3": -2147483648,
+      "notification_show_icon:8": "default",
+      "notification_style:8": "default",
+      "notification_subtitle:8": "",
+      "notification_subtitle_scale:5": -1.0,
+      "notification_title:8": "",
+      "notification_title_scale:5": -1.0,
+      "particle_count:3": -1,
+      "questLogic:8": "AND",
+      "repeatTime:3": -1,
+      "repeat_relative:1": 1,
+      "simultaneous:1": 0,
+      "snd_complete:8": "random.levelup",
+      "snd_update:8": "random.levelup",
+      "taskLogic:8": "AND",
+      "visibility:8": "NORMAL"
+    }
+  },
+  "questIDHigh:4": 0,
+  "questIDLow:4": 287,
+  "rewards:9": {},
+  "tasks:9": {
+    "0:10": {
+      "autoConsume:1": 0,
+      "consume:1": 0,
+      "groupDetect:1": 0,
+      "ignoreNBT:1": 0,
+      "index:3": 0,
+      "partialMatch:1": 1,
+      "requireOnlyOneItem:1": 0,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "Damage:2": 0,
+          "OreDict:8": "",
+          "id:8": "hbm:item.missile_soyuz_lander"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    },
+    "1:10": {
+      "autoConsume:1": 0,
+      "consume:1": 0,
+      "groupDetect:1": 0,
+      "ignoreNBT:1": 1,
+      "index:3": 1,
+      "partialMatch:1": 1,
+      "requireOnlyOneItem:1": 0,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "Damage:2": 0,
+          "OreDict:8": "",
+          "id:8": "hbm:item.sat_gerald",
+          "tag:10": {}
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "preRequisites:9": {
+    "0:10": {
+      "questIDHigh:4": 0,
+      "questIDLow:4": 187
+    }
+  },
+  "properties:10": {
+    "betterquesting:10": {
+      "autoClaim:1": 0,
+      "completion_animation:8": "default",
+      "completion_particle:8": "default",
+      "confetti_icon:10": {
+        "Count:3": 0,
+        "Damage:2": 0,
+        "OreDict:8": "",
+        "id:8": "minecraft:stick"
+      },
+      "countAsQuest:1": 1,
+      "desc:8": "§3Печь §rи §3Отопительная печь §rявляются устройствами, способными производить тепло ( §eТУ §r) от твёрдого топлива для любых машин, которым необходима энергия для работы.\n\nОбе машины похожи по принципу работы. Чтобы они могли передавать тепло, сверху должна быть размещена еще одна машина для приёма тепла, так чтобы медная нагревательная пластина на принимающей машине находилась сверху медной нагревательной пластины машины, вырабатывающей тепло.\n\nПосле строительства эти машины можно заполнить твёрдым топливом, которое будет сгорать до тех пор, пока топливо не закончится или пока буфер тепла не заполнится. Топливо не будет потребляться, если его буфер полон — таким образом, обе машины достаточно эффективны в сохранении топлива.\n\nОсновное различие между этими двумя машинами заключается в их скорости: топка сжигает топливо намного медленнее при полной эффективности, тогда как печь для обогрева вырабатывает в пять раз больше тепла (но в восемь раз быстрее). Несмотря на свою неэффективность, печь для обогрева часто предпочитают за гораздо более высокую теплоотдачу и теплоёмкость. Однако она не может обогревать двигатель Стирлинга, так как её базовая мощность (500 TU/t) автоматически приведёт к превышению скорости двигателя; у тяжёлого двигателя Стирлинга такой проблемы нет.\n\nКроме того, нагревательная печь может получать тепло от других теплообразующих машин, размещенных под ней: их можно ставить друг на друга для машин, требующих много тепла, таких как тигель. Однако получаемое тепло при передаче на машину сверху уменьшается вдвое.",
+      "globalShare:1": 0,
+      "icon:10": {
+        "Count:3": 1,
+        "Damage:2": 0,
+        "OreDict:8": "",
+        "id:8": "hbm:tile.heater_oven"
+      },
+      "isMain:1": 0,
+      "isSilent:1": 0,
+      "lockedProgress:1": 0,
+      "name:8": "Нагревательная печь/топка",
+      "notification_duration:5": -1.0,
+      "notification_effect:3": -1,
+      "notification_fade_in:5": -1.0,
+      "notification_fade_out:5": -1.0,
+      "notification_icon_offset_y:3": -2147483648,
+      "notification_icon_scale:5": -1.0,
+      "notification_pos_x:3": -2147483648,
+      "notification_pos_y:3": -2147483648,
+      "notification_show_icon:8": "default",
+      "notification_style:8": "default",
+      "notification_subtitle:8": "",
+      "notification_subtitle_scale:5": -1.0,
+      "notification_title:8": "",
+      "notification_title_scale:5": -1.0,
+      "particle_count:3": -1,
+      "questLogic:8": "AND",
+      "repeatTime:3": -1,
+      "repeat_relative:1": 1,
+      "simultaneous:1": 0,
+      "snd_complete:8": "random.levelup",
+      "snd_update:8": "random.levelup",
+      "taskLogic:8": "OR",
+      "visibility:8": "NORMAL"
+    }
+  },
+  "questIDHigh:4": 8162125792545885492,
+  "questIDLow:4": -7464496251550668189,
+  "rewards:9": {},
+  "tasks:9": {
+    "0:10": {
+      "autoConsume:1": 0,
+      "consume:1": 0,
+      "groupDetect:1": 0,
+      "ignoreNBT:1": 1,
+      "index:3": 0,
+      "partialMatch:1": 1,
+      "requireOnlyOneItem:1": 0,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "Damage:2": 0,
+          "OreDict:8": "",
+          "id:8": "hbm:tile.heater_oven"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    },
+    "1:10": {
+      "autoConsume:1": 0,
+      "consume:1": 0,
+      "groupDetect:1": 0,
+      "ignoreNBT:1": 1,
+      "index:3": 1,
+      "partialMatch:1": 1,
+      "requireOnlyOneItem:1": 0,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "Damage:2": 0,
+          "OreDict:8": "",
+          "id:8": "hbm:tile.heater_firebox"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    }
+  }
+}

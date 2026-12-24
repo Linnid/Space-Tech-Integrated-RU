@@ -1,0 +1,121 @@
+{
+  "preRequisites:9": {
+    "0:10": {
+      "questIDHigh:4": 0,
+      "questIDLow:4": 82
+    }
+  },
+  "properties:10": {
+    "betterquesting:10": {
+      "autoClaim:1": 0,
+      "completion_animation:8": "default",
+      "completion_particle:8": "default",
+      "confetti_icon:10": {
+        "Count:3": 0,
+        "Damage:2": 0,
+        "OreDict:8": "",
+        "id:8": "minecraft:stick"
+      },
+      "countAsQuest:1": 1,
+      "desc:8": "§eРудные залежи базальта §rявляются бесконечным источником ресурсов, которые можно получить с помощью §3Большой горной буровой установки §rи §3Переработчика руды базальта §r.\n\nРабота с дрелью потребует§e200kHE/s §r.\n\nПрежде чем начать раскопки,§eГлубокую Скальную §rпороду, покрывающую рудное месторождение, необходимо удалить. Простым способом сделать это является подрыв породы с помощью §6Горных Зарядов §r.\n\nБольшой горный бур используется для добычи§6рудного основания §rиз их месторождений. Для работы бур требует §6сверло §r, которое можно улучшить, чтобы увеличить скорость его работы. §eУдача §rна сверле влияет на качество добываемой руды основания, каждый уровень удачи добавляет §e10% §rк ценности предмета.\n\nПереработчик руды из коренной породы принимает§6 §rнеобработанной руды коренной породы, добытой с помощью буровой установки, и дробит её на более мелкие части, каждая из которых может дать разные продукты. §a §bЖелезняковая жижа §r, которая образуется во время работы машины, может быть переработана во множество полезных продуктов, особенно если её пропустить через §3Электролизную машину §r.\n\nСканер плотности руды базальта§6 §rпоказывает информацию о составе месторождений руды базальта.\n\nПереработка руды базальта может быть как энергоемкой, так и ресурсоемкой операцией, поэтому рекомендуется заниматься её разведкой только после наличия хорошей инфраструктуры.\n\n§2Рассмотрите возможность установки улучшения экономии энергии на бур, так как оно только снижает потребление энергии, не влияя на скорость добычи. Кроме того, установка улучшения эффективности на дробилку руды позволит ей выдавать больше ресурсов. §r §r\n\nРекомендуется ознакомиться с вики.\n\n[url]https://nucleartech.wiki/wiki/Bedrock_Ore[/url]",
+      "globalShare:1": 0,
+      "icon:10": {
+        "Count:3": 1,
+        "Damage:2": 0,
+        "OreDict:8": "",
+        "id:8": "hbm:tile.machine_ore_slopper"
+      },
+      "isMain:1": 0,
+      "isSilent:1": 0,
+      "lockedProgress:1": 0,
+      "name:8": "Добыча руды из нижнего слоя",
+      "notification_duration:5": -1.0,
+      "notification_effect:3": -1,
+      "notification_fade_in:5": -1.0,
+      "notification_fade_out:5": -1.0,
+      "notification_icon_offset_y:3": -2147483648,
+      "notification_icon_scale:5": -1.0,
+      "notification_pos_x:3": -2147483648,
+      "notification_pos_y:3": -2147483648,
+      "notification_show_icon:8": "default",
+      "notification_style:8": "default",
+      "notification_subtitle:8": "",
+      "notification_subtitle_scale:5": -1.0,
+      "notification_title:8": "",
+      "notification_title_scale:5": -1.0,
+      "particle_count:3": -1,
+      "questLogic:8": "AND",
+      "repeatTime:3": -1,
+      "repeat_relative:1": 1,
+      "simultaneous:1": 0,
+      "snd_complete:8": "random.levelup",
+      "snd_update:8": "random.levelup",
+      "taskLogic:8": "AND",
+      "visibility:8": "NORMAL"
+    }
+  },
+  "questIDHigh:4": 0,
+  "questIDLow:4": 44,
+  "rewards:9": {
+    "0:10": {
+      "ignoreDisabled:1": 0,
+      "index:3": 0,
+      "rewardID:8": "bq_standard:item",
+      "rewards:9": {
+        "0:10": {
+          "Count:3": 1,
+          "Damage:2": 0,
+          "OreDict:8": "",
+          "id:8": "amazingtrophies:trophy",
+          "tag:10": {
+            "trophyID:8": "excavator"
+          }
+        }
+      }
+    }
+  },
+  "tasks:9": {
+    "0:10": {
+      "autoConsume:1": 0,
+      "consume:1": 0,
+      "groupDetect:1": 0,
+      "ignoreNBT:1": 0,
+      "index:3": 0,
+      "partialMatch:1": 1,
+      "requireOnlyOneItem:1": 0,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "Damage:2": 0,
+          "OreDict:8": "",
+          "id:8": "hbm:tile.machine_excavator"
+        },
+        "1:10": {
+          "Count:3": 1,
+          "Damage:2": 0,
+          "OreDict:8": "",
+          "id:8": "hbm:tile.machine_ore_slopper"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    },
+    "1:10": {
+      "autoConsume:1": 0,
+      "consume:1": 0,
+      "groupDetect:1": 0,
+      "ignoreNBT:1": 1,
+      "index:3": 1,
+      "partialMatch:1": 1,
+      "requireOnlyOneItem:1": 0,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "Damage:2": 0,
+          "OreDict:8": "",
+          "id:8": "hbm:item.ore_density_scanner"
+        }
+      },
+      "taskID:8": "bq_standard:optional_retrieval"
+    }
+  }
+}

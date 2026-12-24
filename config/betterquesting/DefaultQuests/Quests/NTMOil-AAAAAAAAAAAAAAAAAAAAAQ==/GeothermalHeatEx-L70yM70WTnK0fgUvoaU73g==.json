@@ -1,0 +1,90 @@
+{
+  "preRequisites:9": {
+    "0:10": {
+      "questIDHigh:4": 0,
+      "questIDLow:4": 64,
+      "type:1": 1
+    },
+    "1:10": {
+      "questIDHigh:4": 0,
+      "questIDLow:4": 30,
+      "type:1": 1
+    }
+  },
+  "properties:10": {
+    "betterquesting:10": {
+      "autoClaim:1": 0,
+      "completion_animation:8": "default",
+      "completion_particle:8": "default",
+      "confetti_icon:10": {
+        "Count:3": 0,
+        "Damage:2": 0,
+        "OreDict:8": "",
+        "id:8": "minecraft:stick"
+      },
+      "countAsQuest:1": 1,
+      "desc:8": "Геотермальный теплообменник§3 §r— это машина, которая использует тепло от §bлавы §r, §bвулканической лавы §rили геотермальных источников под ним, чтобы нагревать все, что может нагревать обычный котел, например §bводу §rи §bмасло §r.\n\nОн работает на коробке размером 15x15x10 под ним, расположенной прямо под центром машины. Каждый \"горячий блок\" в его рабочей зоне вносит некоторое тепло в теплообменник, и если присутствует хотя бы один геотермальный источник, общий тепловой выход утраивается. Только 3 блока достаточно горячие, чтобы приносить тепло в теплообменник:\n\nЛава (источник или текущие блоки):§e5 ТУ §rВулканическая лава: §e150 ТУ §rГеотермальные отверстия: §e300 ТУ §r(фактически всегда 900)\n\nНаиболее оптимальный способ эксплуатации геотермального теплообменника — разместить его на уровне Y 9, над геотермальной вентиляцией, а затем заполнить остальную часть его рабочей области лавой. Учитывая, что в среднем жилка рудного основания содержит около 5 блоков рудного основания, геотермальный теплообменник теоретически может генерировать 34 875 TU, но на практике тепловая отдача варьируется, поскольку геотермальные вентиляции могут пассивно генерировать вулканическую лаву, что может повысить или понизить общий тепловой поток, если вулканическая лава затвердеет в базальт.",
+      "globalShare:1": 0,
+      "icon:10": {
+        "Count:3": 1,
+        "Damage:2": 0,
+        "OreDict:8": "",
+        "id:8": "hbm:tile.machine_hephaestus"
+      },
+      "isMain:1": 0,
+      "isSilent:1": 0,
+      "lockedProgress:1": 0,
+      "name:8": "Геотермальный теплообменник",
+      "notification_duration:5": -1.0,
+      "notification_effect:3": -1,
+      "notification_fade_in:5": -1.0,
+      "notification_fade_out:5": -1.0,
+      "notification_icon_offset_y:3": -2147483648,
+      "notification_icon_scale:5": -1.0,
+      "notification_pos_x:3": -2147483648,
+      "notification_pos_y:3": -2147483648,
+      "notification_show_icon:8": "default",
+      "notification_style:8": "default",
+      "notification_subtitle:8": "",
+      "notification_subtitle_scale:5": -1.0,
+      "notification_title:8": "",
+      "notification_title_scale:5": -1.0,
+      "particle_count:3": -1,
+      "questLogic:8": "AND",
+      "repeatTime:3": -1,
+      "repeat_relative:1": 1,
+      "simultaneous:1": 0,
+      "snd_complete:8": "random.levelup",
+      "snd_update:8": "random.levelup",
+      "taskLogic:8": "OR",
+      "visibility:8": "NORMAL"
+    }
+  },
+  "questIDHigh:4": 3439960888178003570,
+  "questIDLow:4": -5440905597683418146,
+  "rewards:9": {},
+  "tasks:9": {
+    "0:10": {
+      "index:3": 0,
+      "taskID:8": "bq_standard:checkbox"
+    },
+    "1:10": {
+      "autoConsume:1": 0,
+      "consume:1": 0,
+      "groupDetect:1": 0,
+      "ignoreNBT:1": 1,
+      "index:3": 1,
+      "partialMatch:1": 1,
+      "requireOnlyOneItem:1": 0,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "Damage:2": 0,
+          "OreDict:8": "",
+          "id:8": "hbm:tile.machine_hephaestus"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    }
+  }
+}
